@@ -1,2 +1,2 @@
-rootProject.name = "UrbanDeviceCompanion"
-include(":app")
+android.useAndroidX=true
+kotlin.code.style=official
